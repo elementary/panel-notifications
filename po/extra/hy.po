@@ -8,61 +8,65 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-04 20:13+0000\n"
-"PO-Revision-Date: 2019-11-07 10:52-0800\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-28 21:04+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/wingpanel/"
+"indicator-notifications-extra/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/notifications.metainfo.xml.in:11
 msgid "Notifications Indicator"
-msgstr ""
+msgstr "Ծանուցումների ինդիկատոր"
 
 #: data/notifications.metainfo.xml.in:12
 msgid "See missed notifications in the panel"
-msgstr ""
+msgstr "Տեսեք բաց թողնված ծանուցումները վահանակում"
 
 #: data/notifications.metainfo.xml.in:28
 msgid "elementary, Inc."
-msgstr ""
+msgstr "elementary, Inc."
 
 #: data/notifications.metainfo.xml.in:36 data/notifications.metainfo.xml.in:59
 #: data/notifications.metainfo.xml.in:75 data/notifications.metainfo.xml.in:88
 msgid "Minor updates:"
-msgstr ""
+msgstr "Փոքր թարմացումներ՝"
 
 #: data/notifications.metainfo.xml.in:38 data/notifications.metainfo.xml.in:49
 #: data/notifications.metainfo.xml.in:63 data/notifications.metainfo.xml.in:77
 #: data/notifications.metainfo.xml.in:90
 msgid "Updated translations"
-msgstr ""
+msgstr "Թարմացված թարգմանություններ"
 
 #: data/notifications.metainfo.xml.in:45
 msgid "New Features:"
-msgstr ""
+msgstr "Նոր հնարավորություններ՝"
 
 #: data/notifications.metainfo.xml.in:47
 msgid "Support notifications with buttons"
-msgstr ""
+msgstr "Ավելացվել է կոճակներով ծանուցումների աջակցություն"
 
 #: data/notifications.metainfo.xml.in:48
 msgid "Collapsible app sections"
-msgstr ""
+msgstr "Ավելացվել են հավելվածների ծալվող բաժիններ"
 
 #: data/notifications.metainfo.xml.in:61
 msgid "Remove notification from list if bubble dismissed"
-msgstr ""
+msgstr "Ապահովվել է ծանուցման հեռացումը ցանկից՝ պղպջակը փակելիս"
 
 #: data/notifications.metainfo.xml.in:62
 msgid "Ensure accurate count in tooltip"
-msgstr ""
+msgstr "Ապահովվել է հուշման մեջ ճշգրիտ քանակի ցուցադրումը"
 
 #: data/notifications.metainfo.xml.in:84
 msgid "Fixes:"
-msgstr ""
+msgstr "Շտկումներ՝"
 
 #: data/notifications.metainfo.xml.in:86
 msgid "Clear All button no longer leaves undeletable notifications"
 msgstr ""
+"Շտկվել է «Մաքրել բոլորը» կոճակից հետո չջնջվող ծանուցումներ մնալու խնդիրը"
