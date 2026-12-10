@@ -31,6 +31,26 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="9.0.0" date="2026-12-09" urgency="medium">
+      <description>
+        <p>Minor updates:</p>
+        <ul>
+          <li>Add animation to clear all button</li>
+          <li>Updated translations</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/panel-notifications/issues/85">Indicator icon blurry on HiDPI</issue>
+        <issue url="https://github.com/elementary/panel-notifications/issues/123">Large amount of notifications causes wingpanel to crash</issue>
+        <issue url="https://github.com/elementary/panel-notifications/issues/237">Large number of notifications slow down whole panel</issue>
+        <issue url="https://github.com/elementary/panel-notifications/issues/246">Notifications aren't sorted?</issue>
+        <issue url="https://github.com/elementary/panel-notifications/issues/313">Open with a keyboard shortcut</issue>
+        <issue url="https://github.com/elementary/panel-notifications/issues/317">Notification indication and tooltip is not updated when clearning notifications</issue>
+        <issue url="https://github.com/elementary/panel-notifications/issues/356">Tooltip text of the brush icon always says "NotificationsListHeader" instead of an app name</issue>
+        <issue url="https://github.com/elementary/panel-notifications/issues/362">Swipe to clear notifications no longer working</issue>
+      </issues>
+    </release>
+
     <release version="7.1.1" date="2024-08-21" urgency="medium">
       <description>
         <p>Minor updates:</p>
