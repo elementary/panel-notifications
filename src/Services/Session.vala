@@ -23,7 +23,6 @@
  */
 public class Notifications.Session : GLib.Object {
     private const string SESSION_FILE_NAME = ".notifications.session";
-    private static Session? instance = null;
 
     private File session_file = null;
 
@@ -41,15 +40,7 @@ public class Notifications.Session : GLib.Object {
 
     private KeyFile key;
 
-    public static Session get_instance () {
-        if (instance == null) {
-            instance = new Session ();
-        }
-
-        return instance;
-    }
-
-    private Session () {
+    public Session () {
         session_file = File.new_for_path (Path.build_filename (Environment.get_user_cache_dir (), SESSION_FILE_NAME));
         if (!session_file.query_exists ()) {
             create_session_file ();
