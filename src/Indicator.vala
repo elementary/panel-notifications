@@ -68,6 +68,16 @@ public class Notifications.Indicator : Wingpanel.Indicator {
         action_group = new SimpleActionGroup ();
         action_group.add_action (clear_all_action);
         action_group.add_action (clear_app_action);
+
+        monitor.notification_received.connect (on_notification_received);
+        monitor.notification_closed.connect (on_notification_closed);
+        monitor.init.begin ((obj, res) => {
+            try {
+                ((NotificationsMonitor) obj).init.end (res);
+            } catch (Error e) {
+                critical ("Unable to monitor notifications bus: %s", e.message);
+            }
+        });
     }
 
     public override Gtk.Widget get_display_widget () {
@@ -78,16 +88,6 @@ public class Notifications.Indicator : Wingpanel.Indicator {
             };
 
             list_store.items_changed.connect (set_display_icon_name);
-
-            monitor.notification_received.connect (on_notification_received);
-            monitor.notification_closed.connect (on_notification_closed);
-            monitor.init.begin ((obj, res) => {
-                try {
-                    ((NotificationsMonitor) obj).init.end (res);
-                } catch (Error e) {
-                    critical ("Unable to monitor notifications bus: %s", e.message);
-                }
-            });
 
             if (keybinding_settings != null) {
                 keybinding_settings.changed["panel-notifications-menu"].connect (update_tooltip);
