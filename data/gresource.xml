@@ -5,4 +5,7 @@
     <file compressed="true">ListItem.css</file>
     <file compressed="true" preprocess="xml-stripblanks">icons/notification.svg</file>
   </gresource>
+  <gresource prefix="/io/elementary/wingpanel/icons">
+    <file alias="scalable/status/notification-complete-symbolic.svg" compressed="true" preprocess="xml-stripblanks">icons/notification-complete-symbolic.svg</file>
+  </gresource>
 </gresources>

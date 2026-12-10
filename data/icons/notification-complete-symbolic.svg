@@ -1,0 +1,119 @@
+<svg
+        xmlns='http://www.w3.org/2000/svg'
+        xmlns:svg='http://www.w3.org/2000/svg'
+        xmlns:gpa='https://www.gtk.org/grappa'
+        gpa:version='1'
+        gpa:state='0'
+        id='svg4'
+        width='16'
+        height='16'>
+  <g
+          id='alert-mask-group'
+          mask='url(#alert-mask)'>
+    <path
+            id='bell'
+            class='foreground foreground-fill'
+            style='isolation:auto'
+            color='rgb(190,190,190)'
+            fill='url(#gpa:foreground) rgb(0,0,0)'
+            fill-opacity='1'
+            fill-rule='nonzero'
+            stroke='none'
+            opacity='0.5'
+            overflow='visible'
+            d='M 8 1 C 7.4477 1, 7 1.44772, 7 2 L 7 2.01 C 5.236 2.466, 4.002 4.178, 4 6 C 4 6, 4 11, 2.34 11.621 C 2.324 11.632, 2.317 11.652, 2.3 11.664 C 2.237 11.7134, 2.1826 11.7729, 2.139 11.84 C 2.121 11.867, 2.1 11.888, 2.086 11.916 C 2.03136 12.019, 2.00188 12.1334, 2 12.25 C 2 12.666, 2.335 13, 2.75 13 L 13.25 13 C 13.666 13, 14 12.666, 14 12.25 C 13.9981 12.1334, 13.9686 12.019, 13.914 11.916 C 13.9 11.888, 13.879 11.866, 13.862 11.84 C 13.8181 11.7728, 13.7634 11.7133, 13.7 11.664 C 13.684 11.652, 13.677 11.632, 13.66 11.621 C 12 11.001, 12 6, 12 6 C 11.998 4.177, 10.765 2.465, 9 2.01 L 9 2 C 9 1.44772, 8.5523 1, 8 1 Z'
+            gpa:animation-repeat='0'
+            gpa:animation-segment='0'>
+    </path>
+    <path
+            id='clapper'
+            class='foreground foreground-fill'
+            style='display:inline;isolation:auto'
+            mask='url(#bell-mask)'
+            fill='url(#gpa:foreground) rgb(0,0,0)'
+            fill-opacity='0.5'
+            fill-rule='nonzero'
+            stroke='none'
+            d='M 10 13.5 A 2 2 0 0 1 8 15.5 A 2 2 0 0 1 6 13.5 A 2 2 0 0 1 8 11.5 A 2 2 0 0 1 10 13.5 Z'
+            gpa:animation-repeat='0'
+            gpa:animation-segment='0'>
+    </path>
+  </g>
+  <g
+          id='alert-group'
+          transform='none'>
+    <path
+            id='path11834'
+            class=''
+            fill='url(#gpa:success) rgb(51,209,122)'
+            fill-opacity='1'
+            fill-rule='nonzero'
+            d='M 12.5 9 C 10.567 9, 9 10.567, 9 12.5 C 9 14.433, 10.567 16, 12.5 16 C 14.433 16, 16 14.433, 16 12.5 C 16 10.567, 14.433 9, 12.5 9 Z M 14.4746 10.5 C 14.5071 10.4991, 14.5384 10.501, 14.5703 10.5058 C 14.6981 10.5251, 14.8211 10.589, 14.9043 10.6952 C 15.0295 10.856, 15.0298 11.0719, 14.918 11.2324 L 12.4316 14.7831 C 12.3965 14.8335, 12.3516 14.8773, 12.2988 14.9121 C 12.0879 15.0502, 11.8003 15.0233, 11.625 14.8456 C 11.6227 14.8431, 11.621 14.8405, 11.6191 14.8379 L 10.1172 12.9727 C 9.9072 12.7034, 10.0183 12.4109, 10.1504 12.2812 C 10.3321 12.1028, 10.6824 12.0802, 10.8887 12.2969 L 11.9258 13.2948 L 14.1113 10.6543 C 14.1173 10.6472, 14.1246 10.6412, 14.1328 10.6367 C 14.1519 10.6193, 14.1716 10.6023, 14.1934 10.5878 C 14.2792 10.5312, 14.3771 10.5023, 14.4746 10.5 Z'
+            gpa:animation-repeat='0'
+            gpa:animation-segment='0'>
+    </path>
+    <mask
+            id='alert-mask'
+            opacity='1'>
+      <rect
+              id='bg'
+              class=''
+              fill='rgb(255,255,255)'
+              x='0'
+              y='0'
+              width='100%'
+              height='100%'
+              gpa:animation-repeat='0'
+              gpa:animation-segment='0'>
+      </rect>
+      <circle
+              id='path1'
+              class=''
+              fill='rgb(0,0,0)'
+              stroke='rgb(0,0,0)'
+              stroke-width='2'
+              stroke-linecap='butt'
+              stroke-linejoin='miter'
+              stroke-miterlimit='4'
+              cx='12.5'
+              cy='12.5'
+              r='3.5'
+              gpa:animation-repeat='0'
+              gpa:animation-segment='0'>
+      </circle>
+    </mask>
+  </g>
+  <mask
+          id='bell-mask'
+          opacity='1'>
+    <rect
+            id='rect1'
+            class=''
+            fill='rgb(255,255,255)'
+            x='0'
+            y='0'
+            width='100%'
+            height='100%'
+            gpa:animation-repeat='0'
+            gpa:animation-segment='0'>
+    </rect>
+    <path
+            id='bell-clip'
+            class=''
+            style='isolation:auto'
+            color='rgb(190,190,190)'
+            fill='rgb(0,0,0)'
+            fill-opacity='1'
+            fill-rule='nonzero'
+            stroke='rgb(0,0,0)'
+            stroke-width='2'
+            stroke-linecap='butt'
+            stroke-linejoin='miter'
+            stroke-miterlimit='4'
+            overflow='visible'
+            d='M 8 1 C 7.4477 1, 7 1.44772, 7 2 L 7 2.01 C 5.236 2.466, 4.002 4.178, 4 6 C 4 6, 4 11, 2.34 11.621 C 2.324 11.632, 2.317 11.652, 2.3 11.664 C 2.237 11.7134, 2.1826 11.7729, 2.139 11.84 C 2.121 11.867, 2.1 11.888, 2.086 11.916 C 2.03136 12.019, 2.00188 12.1334, 2 12.25 C 2 12.666, 2.335 13, 2.75 13 L 13.25 13 C 13.666 13, 14 12.666, 14 12.25 C 13.9981 12.1334, 13.9686 12.019, 13.914 11.916 C 13.9 11.888, 13.879 11.866, 13.862 11.84 C 13.8181 11.7728, 13.7634 11.7133, 13.7 11.664 C 13.684 11.652, 13.677 11.632, 13.66 11.621 C 12 11.001, 12 6, 12 6 C 11.998 4.177, 10.765 2.465, 9 2.01 L 9 2 C 9 1.44772, 8.5523 1, 8 1 Z'
+            gpa:animation-repeat='0'
+            gpa:animation-segment='0'>
+    </path>
+  </mask>
+</svg>
