@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 20:13+0000\n"
+"POT-Creation-Date: 2026-12-10 19:06+0000\n"
 "PO-Revision-Date: 2023-09-09 09:08+0000\n"
 "Last-Translator: Nathan <bonnemainsnathan@gmail.com>\n"
 "Language-Team: French <https://l10n.elementary.io/projects/wingpanel/"
@@ -31,42 +31,47 @@ msgstr "Visualisez les notifications manquées dans le panneau"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/notifications.metainfo.xml.in:36 data/notifications.metainfo.xml.in:59
-#: data/notifications.metainfo.xml.in:75 data/notifications.metainfo.xml.in:88
+#: data/notifications.metainfo.xml.in:36 data/notifications.metainfo.xml.in:56
+#: data/notifications.metainfo.xml.in:79 data/notifications.metainfo.xml.in:95
+#: data/notifications.metainfo.xml.in:108
 msgid "Minor updates:"
 msgstr "Mises à jour mineures :"
 
-#: data/notifications.metainfo.xml.in:38 data/notifications.metainfo.xml.in:49
-#: data/notifications.metainfo.xml.in:63 data/notifications.metainfo.xml.in:77
-#: data/notifications.metainfo.xml.in:90
+#: data/notifications.metainfo.xml.in:38
+msgid "Add animation to clear all button"
+msgstr ""
+
+#: data/notifications.metainfo.xml.in:39 data/notifications.metainfo.xml.in:58
+#: data/notifications.metainfo.xml.in:69 data/notifications.metainfo.xml.in:83
+#: data/notifications.metainfo.xml.in:97 data/notifications.metainfo.xml.in:110
 msgid "Updated translations"
 msgstr "Mise à jour des traductions"
 
-#: data/notifications.metainfo.xml.in:45
+#: data/notifications.metainfo.xml.in:65
 msgid "New Features:"
 msgstr "Nouvelles fonctionnalités :"
 
-#: data/notifications.metainfo.xml.in:47
+#: data/notifications.metainfo.xml.in:67
 msgid "Support notifications with buttons"
 msgstr "Prise en charge des notifications avec boutons"
 
-#: data/notifications.metainfo.xml.in:48
+#: data/notifications.metainfo.xml.in:68
 msgid "Collapsible app sections"
 msgstr "Sections de l'application repliables"
 
-#: data/notifications.metainfo.xml.in:61
+#: data/notifications.metainfo.xml.in:81
 msgid "Remove notification from list if bubble dismissed"
 msgstr "Suppression de la notification de la liste si la bulle est rejetée"
 
-#: data/notifications.metainfo.xml.in:62
+#: data/notifications.metainfo.xml.in:82
 msgid "Ensure accurate count in tooltip"
 msgstr "Nous avons veillé à ce que le compteur soit correct dans l'infobulle"
 
-#: data/notifications.metainfo.xml.in:84
+#: data/notifications.metainfo.xml.in:104
 msgid "Fixes:"
 msgstr "Corrections :"
 
-#: data/notifications.metainfo.xml.in:86
+#: data/notifications.metainfo.xml.in:106
 msgid "Clear All button no longer leaves undeletable notifications"
 msgstr ""
 "Le bouton « Effacer tout » ne laisse désormais plus de notifications "
