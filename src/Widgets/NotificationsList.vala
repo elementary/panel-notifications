@@ -147,7 +147,6 @@ public class Notifications.NotificationsList : Granite.Bin {
     private void on_items_changed () {
         if (list_model.get_n_items () == 0) {
             stack.visible_child_name = "placeholder";
-            Session.get_instance ().clear ();
         } else {
             stack.visible_child_name = "list";
         }

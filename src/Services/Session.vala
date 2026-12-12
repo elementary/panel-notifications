@@ -23,7 +23,6 @@
  */
 public class Notifications.Session : GLib.Object {
     private const string SESSION_FILE_NAME = ".notifications.session";
-    private static Session? instance = null;
 
     private File session_file = null;
 
@@ -41,15 +40,7 @@ public class Notifications.Session : GLib.Object {
 
     private KeyFile key;
 
-    public static Session get_instance () {
-        if (instance == null) {
-            instance = new Session ();
-        }
-
-        return instance;
-    }
-
-    private Session () {
+    public Session () {
         session_file = File.new_for_path (Path.build_filename (Environment.get_user_cache_dir (), SESSION_FILE_NAME));
         if (!session_file.query_exists ()) {
             create_session_file ();
@@ -92,7 +83,7 @@ public class Notifications.Session : GLib.Object {
     }
 
     public void add_notification (Notification notification, bool write_file = true) {
-        string id = "%i.%u".printf ((int) notification.timestamp.to_unix (), notification.server_id);
+        string id = "%lld.%u".printf (notification.timestamp.to_unix (), notification.server_id);
         key.set_int64 (id, UNIX_TIME_KEY, notification.timestamp.to_unix ());
         key.set_string (id, APP_ICON_KEY, notification.app_icon);
         key.set_string (id, APP_NAME_KEY, notification.app_name);
@@ -121,7 +112,7 @@ public class Notifications.Session : GLib.Object {
                 }
             }
 
-            var id = "%i.%u".printf ((int) notification.timestamp.to_unix (), notification.server_id);
+            var id = "%lld.%u".printf (notification.timestamp.to_unix (), notification.server_id);
             key.remove_group (id);
         } catch (KeyFileError e) {
             warning (e.message);
