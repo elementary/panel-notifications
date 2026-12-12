@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: notifications-indicator\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 19:06+0000\n"
+"POT-Creation-Date: 2026-12-12 02:19+0000\n"
 "PO-Revision-Date: 2018-03-28 16:12-0700\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -16,41 +16,41 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/Indicator.vala:77
+#: src/Indicator.vala:89
 msgid "Updating notifications…"
 msgstr ""
 
-#: src/Indicator.vala:250
+#: src/Indicator.vala:252
 msgid "Middle-click to disable Do Not Disturb"
 msgstr ""
 
-#: src/Indicator.vala:252
+#: src/Indicator.vala:254
 msgid "Middle-click to enable Do Not Disturb"
 msgstr ""
 
-#: src/Indicator.vala:259
+#: src/Indicator.vala:261
 msgid "No notifications"
 msgstr ""
 
-#: src/Indicator.vala:262
+#: src/Indicator.vala:264
 msgid "1 notification"
 msgstr ""
 
 #. / TRANSLATORS: A tooltip text for the indicator representing the number of notifications.
 #. / e.g. "2 notifications from 1 app" or "5 notifications from 3 apps"
-#: src/Indicator.vala:272
+#: src/Indicator.vala:274
 #, c-format
 msgid "%s from %s"
 msgstr ""
 
-#: src/Indicator.vala:273
+#: src/Indicator.vala:275
 #, c-format
 msgid "%u notification"
 msgid_plural "%u notifications"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Indicator.vala:274
+#: src/Indicator.vala:276
 #, c-format
 msgid "%i app"
 msgid_plural "%u apps"
@@ -71,6 +71,10 @@ msgstr ""
 
 #: src/Widgets/NotificationsList.vala:42
 msgid "No Notifications"
+msgstr ""
+
+#: src/Widgets/NotificationsList.vala:43
+msgid "Bubbles will appear here when sent"
 msgstr ""
 
 #: src/Widgets/ListHeader.vala:73 src/Widgets/ListHeader.vala:89

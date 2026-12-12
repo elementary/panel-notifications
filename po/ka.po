@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 19:06+0000\n"
+"POT-Creation-Date: 2026-12-12 02:19+0000\n"
 "PO-Revision-Date: 2026-09-25 03:03+0000\n"
 "Last-Translator: NorwayFun <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://l10n.elementaryos.org/projects/wingpanel/"
@@ -15,40 +15,40 @@ msgstr ""
 "X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-03-14 07:32+0000\n"
 
-#: src/Indicator.vala:77
+#: src/Indicator.vala:89
 msgid "Updating notifications…"
 msgstr "გაფრთხილებების განახლება…"
 
-#: src/Indicator.vala:250
+#: src/Indicator.vala:252
 msgid "Middle-click to disable Do Not Disturb"
 msgstr "შუა წკაპი \"არ შემაწუხოთ\" რეჟიმის გამოსართავად"
 
-#: src/Indicator.vala:252
+#: src/Indicator.vala:254
 msgid "Middle-click to enable Do Not Disturb"
 msgstr "შუა წკაპი \"არ შემაწუხოთ\" რეჟიმის ჩასართავად"
 
-#: src/Indicator.vala:259
+#: src/Indicator.vala:261
 msgid "No notifications"
 msgstr "გაფრთხილების გარეშე"
 
-#: src/Indicator.vala:262
+#: src/Indicator.vala:264
 msgid "1 notification"
 msgstr "1 გაფრთხილება"
 
 #. / TRANSLATORS: A tooltip text for the indicator representing the number of notifications.
 #. / e.g. "2 notifications from 1 app" or "5 notifications from 3 apps"
-#: src/Indicator.vala:272
+#: src/Indicator.vala:274
 #, c-format
 msgid "%s from %s"
 msgstr "%s -ი %s-სგან"
 
-#: src/Indicator.vala:273
+#: src/Indicator.vala:275
 #, c-format
 msgid "%u notification"
 msgid_plural "%u notifications"
 msgstr[0] "%u გაფრთხლება"
 
-#: src/Indicator.vala:274
+#: src/Indicator.vala:276
 #, c-format
 msgid "%i app"
 msgid_plural "%u apps"
@@ -69,6 +69,10 @@ msgstr "გაფრთხილებების მორგება…"
 #: src/Widgets/NotificationsList.vala:42
 msgid "No Notifications"
 msgstr "გაფრთხილებების არაა"
+
+#: src/Widgets/NotificationsList.vala:43
+msgid "Bubbles will appear here when sent"
+msgstr ""
 
 #: src/Widgets/ListHeader.vala:73 src/Widgets/ListHeader.vala:89
 #, c-format

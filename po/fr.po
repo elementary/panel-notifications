@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 19:06+0000\n"
+"POT-Creation-Date: 2026-12-12 02:19+0000\n"
 "PO-Revision-Date: 2025-02-07 17:16+0000\n"
 "Last-Translator: Nathan <bonnemainsnathan@gmail.com>\n"
 "Language-Team: French <https://l10n.elementary.io/projects/wingpanel/"
@@ -15,41 +15,41 @@ msgstr ""
 "X-Generator: Weblate 5.9.2\n"
 "X-Launchpad-Export-Date: 2017-03-14 07:32+0000\n"
 
-#: src/Indicator.vala:77
+#: src/Indicator.vala:89
 msgid "Updating notifications…"
 msgstr "Mise à jour des notifications…"
 
-#: src/Indicator.vala:250
+#: src/Indicator.vala:252
 msgid "Middle-click to disable Do Not Disturb"
 msgstr "Clic central pour désactiver le mode « Ne pas déranger »"
 
-#: src/Indicator.vala:252
+#: src/Indicator.vala:254
 msgid "Middle-click to enable Do Not Disturb"
 msgstr "Clic central pour activer le mode « Ne pas déranger »"
 
-#: src/Indicator.vala:259
+#: src/Indicator.vala:261
 msgid "No notifications"
 msgstr "Aucune notification"
 
-#: src/Indicator.vala:262
+#: src/Indicator.vala:264
 msgid "1 notification"
 msgstr "1 notification"
 
 #. / TRANSLATORS: A tooltip text for the indicator representing the number of notifications.
 #. / e.g. "2 notifications from 1 app" or "5 notifications from 3 apps"
-#: src/Indicator.vala:272
+#: src/Indicator.vala:274
 #, c-format
 msgid "%s from %s"
 msgstr "%s de %s"
 
-#: src/Indicator.vala:273
+#: src/Indicator.vala:275
 #, c-format
 msgid "%u notification"
 msgid_plural "%u notifications"
 msgstr[0] "%u notification"
 msgstr[1] "%u notifications"
 
-#: src/Indicator.vala:274
+#: src/Indicator.vala:276
 #, fuzzy, c-format
 #| msgid "%u app"
 #| msgid_plural "%u apps"
@@ -73,6 +73,10 @@ msgstr "Paramètres des notifications…"
 #: src/Widgets/NotificationsList.vala:42
 msgid "No Notifications"
 msgstr "Aucune notification"
+
+#: src/Widgets/NotificationsList.vala:43
+msgid "Bubbles will appear here when sent"
+msgstr ""
 
 #: src/Widgets/ListHeader.vala:73 src/Widgets/ListHeader.vala:89
 #, c-format
