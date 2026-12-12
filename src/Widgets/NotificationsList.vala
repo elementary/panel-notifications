@@ -39,15 +39,10 @@ public class Notifications.NotificationsList : Granite.Bin {
             text = _("Notifications Settings…")
         };
 
-        var placeholder = new Gtk.Label (_("No Notifications")) {
-            margin_top = 24,
-            margin_bottom = 24,
-            margin_start = 12,
-            margin_end = 12,
-            visible = true
+        var placeholder = new Granite.Placeholder (_("No Notifications")) {
+            description = _("Bubbles will appear here when sent"),
+            icon = new ThemedIcon ("notification-complete-symbolic")
         };
-        placeholder.add_css_class (Granite.STYLE_CLASS_H2_LABEL);
-        placeholder.add_css_class (Granite.CssClass.DIM);
 
         var item_factory = new Gtk.SignalListItemFactory ();
         item_factory.setup.connect (setup_factory);
