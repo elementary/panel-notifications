@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-12 02:19+0000\n"
-"PO-Revision-Date: 2026-11-28 21:04+0000\n"
+"PO-Revision-Date: 2026-12-17 15:05+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/wingpanel/"
 "indicator-notifications-extra/hy/>\n"
@@ -39,7 +39,7 @@ msgstr "Փոքր թարմացումներ՝"
 
 #: data/notifications.metainfo.xml.in:38
 msgid "Add animation to clear all button"
-msgstr ""
+msgstr "Ավելացնել անիմացիա՝ մաքրել ամբողջը սեղմակի համար"
 
 #: data/notifications.metainfo.xml.in:39 data/notifications.metainfo.xml.in:58
 #: data/notifications.metainfo.xml.in:69 data/notifications.metainfo.xml.in:83
