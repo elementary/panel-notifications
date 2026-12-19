@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-12 02:19+0000\n"
-"PO-Revision-Date: 2026-09-05 22:01+0000\n"
+"PO-Revision-Date: 2026-12-20 09:04+0000\n"
 "Last-Translator: Ryo Nakano <ryonakaknock3@gmail.com>\n"
 "Language-Team: Japanese <https://l10n.elementaryos.org/projects/wingpanel/"
 "notifications/ja/>\n"
@@ -72,7 +72,7 @@ msgstr "通知なし"
 
 #: src/Widgets/NotificationsList.vala:43
 msgid "Bubbles will appear here when sent"
-msgstr ""
+msgstr "通知が送信されると、ここに表示されます"
 
 #: src/Widgets/ListHeader.vala:73 src/Widgets/ListHeader.vala:89
 #, c-format
