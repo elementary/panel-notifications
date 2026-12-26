@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-12 02:19+0000\n"
-"PO-Revision-Date: 2026-09-17 17:02+0000\n"
+"PO-Revision-Date: 2026-12-27 16:05+0000\n"
 "Last-Translator: кубик круглый <megarainbow29@gmail.com>\n"
 "Language-Team: Russian <https://l10n.elementaryos.org/projects/wingpanel/"
 "notifications/ru/>\n"
@@ -77,7 +77,7 @@ msgstr "Уведомлений нет"
 
 #: src/Widgets/NotificationsList.vala:43
 msgid "Bubbles will appear here when sent"
-msgstr ""
+msgstr "Отправленные уведомления появятся здесь"
 
 #: src/Widgets/ListHeader.vala:73 src/Widgets/ListHeader.vala:89
 #, c-format
