@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-12 02:19+0000\n"
-"PO-Revision-Date: 2023-09-07 13:34+0000\n"
-"Last-Translator: lenemter <lenemter@gmail.com>\n"
-"Language-Team: Russian <https://l10n.elementary.io/projects/wingpanel/"
+"PO-Revision-Date: 2026-12-27 16:05+0000\n"
+"Last-Translator: кубик круглый <megarainbow29@gmail.com>\n"
+"Language-Team: Russian <https://l10n.elementaryos.org/projects/wingpanel/"
 "indicator-notifications-extra/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 4.17\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/notifications.metainfo.xml.in:11
 msgid "Notifications Indicator"
@@ -40,7 +40,7 @@ msgstr "Незначительные обновления:"
 
 #: data/notifications.metainfo.xml.in:38
 msgid "Add animation to clear all button"
-msgstr ""
+msgstr "Добавлена анимация кнопки «Очистить всё»"
 
 #: data/notifications.metainfo.xml.in:39 data/notifications.metainfo.xml.in:58
 #: data/notifications.metainfo.xml.in:69 data/notifications.metainfo.xml.in:83
