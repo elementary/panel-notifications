@@ -2,7 +2,7 @@ io.elementary.panel.notifications (7.1.1) jammy; urgency=medium
 
   * Release 7.1.1 (#280)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 21 Aug 2024 18:16:06 +0000
+ -- elementary <builds@elementary.io>  Wed, 21 Aug 2024 18:16:06 +0000
 
 io.elementary.panel.notifications (7.1.0) jammy; urgency=medium
 
@@ -22,7 +22,7 @@ io.elementary.panel.notifications (6.0.7) bionic; urgency=medium
   * Update translation files
   * Update translation template
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 19 Oct 2022 02:49:04 +0000
+ -- elementary <builds@elementary.io>  Wed, 19 Oct 2022 02:49:04 +0000
 
 io.elementary.panel.notifications (6.0.6) bionic; urgency=medium
 
@@ -31,7 +31,7 @@ io.elementary.panel.notifications (6.0.6) bionic; urgency=medium
   * Update translation files
   * Update translation template
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 11 Jul 2022 20:05:16 +0000
+ -- elementary <builds@elementary.io>  Mon, 11 Jul 2022 20:05:16 +0000
 
 io.elementary.panel.notifications (6.0.5) bionic; urgency=medium
 
@@ -41,14 +41,14 @@ io.elementary.panel.notifications (6.0.5) bionic; urgency=medium
   * Load notifications without blocking (#241)
   * Clear notifications faster (#242)
 
- -- elementary, Inc. <builds@elementary.io>  Sun, 03 Jul 2022 17:24:57 +0000
+ -- elementary <builds@elementary.io>  Sun, 03 Jul 2022 17:24:57 +0000
 
 io.elementary.panel.notifications (6.0.4) bionic; urgency=medium
 
   * Release 6.0.4 (#236)
   * NotificationsMonitor: Asynchronously register the service (#235)
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 17 Dec 2021 18:35:59 +0000
+ -- elementary <builds@elementary.io>  Fri, 17 Dec 2021 18:35:59 +0000
 
 io.elementary.panel.notifications (6.0.3) bionic; urgency=medium
 
@@ -57,7 +57,7 @@ io.elementary.panel.notifications (6.0.3) bionic; urgency=medium
   * Update translation template
   * NotificationsMonitor: Handle null body in message_filter (#229)
 
- -- elementary, Inc. <builds@elementary.io>  Sat, 11 Dec 2021 05:27:32 +0000
+ -- elementary <builds@elementary.io>  Sat, 11 Dec 2021 05:27:32 +0000
 
 io.elementary.panel.notifications (6.0.2) bionic; urgency=medium
 
@@ -67,7 +67,7 @@ io.elementary.panel.notifications (6.0.2) bionic; urgency=medium
   * NotificationsMonitor: Support Vala 0.54+ (#225)
   * NotificationsMonitor: Replace deprecated eavesdrop monitoring (#224)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 26 Oct 2021 18:02:12 +0000
+ -- elementary <builds@elementary.io>  Tue, 26 Oct 2021 18:02:12 +0000
 
 io.elementary.panel.notifications (6.0.1) bionic; urgency=medium
 
@@ -79,7 +79,7 @@ io.elementary.panel.notifications (6.0.1) bionic; urgency=medium
   * do not read appinfo from autostart dir (#221)
   * l10n: Correctly setup the locales (#218)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 27 Sep 2021 20:39:07 +0000
+ -- elementary <builds@elementary.io>  Mon, 27 Sep 2021 20:39:07 +0000
 
 io.elementary.panel.notifications (6.0.0) bionic; urgency=medium
 
@@ -144,7 +144,7 @@ io.elementary.panel.notifications (6.0.0) bionic; urgency=medium
   * NotificationsList: Move things to construct (#106)
   * Indicator: Remove single-use method (#108)
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 16 Jul 2021 00:04:02 +0000
+ -- elementary <builds@elementary.io>  Fri, 16 Jul 2021 00:04:02 +0000
 
 io.elementary.panel.notifications (2.1.4) bionic; urgency=medium
 
