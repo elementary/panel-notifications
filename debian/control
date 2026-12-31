@@ -21,4 +21,4 @@ Architecture: any
 Depends: io.elementary.notifications, ${misc:Depends}, ${shlibs:Depends}
 Enhances: wingpanel
 Description: WingPanel Notifications Indicator
- WingPanel Notifications Indicator
+ See missed notifications in the panel
