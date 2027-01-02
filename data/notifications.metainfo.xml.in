@@ -14,7 +14,7 @@
 
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/elementary/panel-notifications/7.1.1/data/screenshot.png</image>
+      <image>https://raw.githubusercontent.com/elementary/panel-notifications/9.0.0/data/screenshot.png</image>
     </screenshot>
   </screenshots>
 
@@ -31,7 +31,7 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
-    <release version="9.0.0" date="2026-12-09" urgency="medium">
+    <release version="9.0.0" date="2027-01-03" urgency="medium">
       <description>
         <p>Minor updates:</p>
         <ul>

@@ -1,7 +1,7 @@
 project(
     'notifications',
     'vala', 'c',
-    version: '7.1.1',
+    version: '9.0.0',
     meson_version: '>= 0.58.0'
 )
 
