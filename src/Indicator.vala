@@ -14,6 +14,7 @@ public class Notifications.Indicator : Wingpanel.Indicator {
     private Gee.HashMap<string, Settings> app_settings_cache;
     private GLib.Settings notify_settings;
     private SimpleActionGroup action_group;
+    private Session session;
 
     private GLib.ListStore list_store;
     private Gtk.SortListModel sort_list_model;
@@ -51,7 +52,8 @@ public class Notifications.Indicator : Wingpanel.Indicator {
             section_sorter = new Gtk.CustomSorter ((GLib.CompareDataFunc<GLib.Object>) section_compare)
         };
 
-        var previous_session = Session.get_instance ().get_session_notifications ();
+        session = new Session ();
+        var previous_session = session.get_session_notifications ();
         // Do not block animated drawing of wingpanel
         Idle.add_once (() => {
             foreach (unowned var notification in previous_session) {
@@ -68,6 +70,16 @@ public class Notifications.Indicator : Wingpanel.Indicator {
         action_group = new SimpleActionGroup ();
         action_group.add_action (clear_all_action);
         action_group.add_action (clear_app_action);
+
+        monitor.notification_received.connect (on_notification_received);
+        monitor.notification_closed.connect (on_notification_closed);
+        monitor.init.begin ((obj, res) => {
+            try {
+                ((NotificationsMonitor) obj).init.end (res);
+            } catch (Error e) {
+                critical ("Unable to monitor notifications bus: %s", e.message);
+            }
+        });
     }
 
     public override Gtk.Widget get_display_widget () {
@@ -78,16 +90,6 @@ public class Notifications.Indicator : Wingpanel.Indicator {
             };
 
             list_store.items_changed.connect (set_display_icon_name);
-
-            monitor.notification_received.connect (on_notification_received);
-            monitor.notification_closed.connect (on_notification_closed);
-            monitor.init.begin ((obj, res) => {
-                try {
-                    ((NotificationsMonitor) obj).init.end (res);
-                } catch (Error e) {
-                    critical ("Unable to monitor notifications bus: %s", e.message);
-                }
-            });
 
             if (keybinding_settings != null) {
                 keybinding_settings.changed["panel-notifications-menu"].connect (update_tooltip);
@@ -143,7 +145,7 @@ public class Notifications.Indicator : Wingpanel.Indicator {
         if (app_settings == null || app_settings.get_boolean (REMEMBER_KEY)) {
             add_entry (notification);
 
-            Session.get_instance ().add_notification (notification);
+            session.add_notification (notification);
         }
     }
 
@@ -166,7 +168,7 @@ public class Notifications.Indicator : Wingpanel.Indicator {
     }
 
     private void remove_notification (Notification notification) {
-        Session.get_instance ().remove_notification (notification);
+        session.remove_notification (notification);
 
         uint pos = -1;
         if (list_store.find (notification, out pos)) {
@@ -204,7 +206,7 @@ public class Notifications.Indicator : Wingpanel.Indicator {
     }
 
     private void clear_all () {
-        Session.get_instance ().clear ();
+        session.clear ();
         list_store.remove_all ();
         close ();
     }

@@ -7,10 +7,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-04 20:13+0000\n"
-"PO-Revision-Date: 2023-09-07 13:34+0000\n"
-"Last-Translator: lenemter <lenemter@gmail.com>\n"
-"Language-Team: Russian <https://l10n.elementary.io/projects/wingpanel/"
+"POT-Creation-Date: 2026-12-12 02:19+0000\n"
+"PO-Revision-Date: 2026-12-27 16:05+0000\n"
+"Last-Translator: кубик круглый <megarainbow29@gmail.com>\n"
+"Language-Team: Russian <https://l10n.elementaryos.org/projects/wingpanel/"
 "indicator-notifications-extra/ru/>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 4.17\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/notifications.metainfo.xml.in:11
 msgid "Notifications Indicator"
@@ -32,42 +32,47 @@ msgstr "Смотрите пропущенные оповещения в пане
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/notifications.metainfo.xml.in:36 data/notifications.metainfo.xml.in:59
-#: data/notifications.metainfo.xml.in:75 data/notifications.metainfo.xml.in:88
+#: data/notifications.metainfo.xml.in:36 data/notifications.metainfo.xml.in:56
+#: data/notifications.metainfo.xml.in:79 data/notifications.metainfo.xml.in:95
+#: data/notifications.metainfo.xml.in:108
 msgid "Minor updates:"
 msgstr "Незначительные обновления:"
 
-#: data/notifications.metainfo.xml.in:38 data/notifications.metainfo.xml.in:49
-#: data/notifications.metainfo.xml.in:63 data/notifications.metainfo.xml.in:77
-#: data/notifications.metainfo.xml.in:90
+#: data/notifications.metainfo.xml.in:38
+msgid "Add animation to clear all button"
+msgstr "Добавлена анимация кнопки «Очистить всё»"
+
+#: data/notifications.metainfo.xml.in:39 data/notifications.metainfo.xml.in:58
+#: data/notifications.metainfo.xml.in:69 data/notifications.metainfo.xml.in:83
+#: data/notifications.metainfo.xml.in:97 data/notifications.metainfo.xml.in:110
 msgid "Updated translations"
 msgstr "Обновлены переводы"
 
-#: data/notifications.metainfo.xml.in:45
+#: data/notifications.metainfo.xml.in:65
 msgid "New Features:"
 msgstr "Новые возможности:"
 
-#: data/notifications.metainfo.xml.in:47
+#: data/notifications.metainfo.xml.in:67
 msgid "Support notifications with buttons"
 msgstr "Поддержка уведомлений с кнопками"
 
-#: data/notifications.metainfo.xml.in:48
+#: data/notifications.metainfo.xml.in:68
 msgid "Collapsible app sections"
 msgstr "Скрываемые секции приложений"
 
-#: data/notifications.metainfo.xml.in:61
+#: data/notifications.metainfo.xml.in:81
 msgid "Remove notification from list if bubble dismissed"
 msgstr "Удаление уведомление из списка, если оно было отклонено"
 
-#: data/notifications.metainfo.xml.in:62
+#: data/notifications.metainfo.xml.in:82
 msgid "Ensure accurate count in tooltip"
 msgstr "Исправлен подсчёт элементов во вспывающей подсказке"
 
-#: data/notifications.metainfo.xml.in:84
+#: data/notifications.metainfo.xml.in:104
 msgid "Fixes:"
 msgstr "Исправления:"
 
-#: data/notifications.metainfo.xml.in:86
+#: data/notifications.metainfo.xml.in:106
 msgid "Clear All button no longer leaves undeletable notifications"
 msgstr "Кнопка «Очистить всё» больше не оставляет незакрываемые уведомления"
 
